@@ -5,6 +5,7 @@ UX Review is a modern and visually appealing blog landing page designed with a f
 🚀 Live Demo: https://ux-review-mahmoud-hamada.vercel.app
 
 ✨ Features
+
 Pixel Perfect Design: Careful attention to margins, padding, and layout consistency.
 
 Fully Responsive: Adapts perfectly to desktops, tablets, and mobile screens.
@@ -16,6 +17,7 @@ Hover Effects: Smooth CSS transitions for an interactive user experience.
 Optimized Assets: Uses Font Awesome icons and Google Fonts for a professional look.
 
 🛠️ Tech Stack
+
 HTML5: Semantic markup for better SEO and accessibility.
 
 CSS3: Custom styles including Flexbox and CSS Grid for layout control.
